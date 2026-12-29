@@ -4,6 +4,8 @@ A 60-day plan for the aptitude and logical reasoning rounds of campus placement 
 
 Download the printable plan: [60_Days_Aptitude_Reasoning_Plan.pdf](60_Days_Aptitude_Reasoning_Plan.pdf)
 
+Note: the page header inside the PDF says "30-Day", but the plan covers all 60 days listed below.
+
 ## Schedule
 
 ### Quantitative aptitude (days 1 to 30)
